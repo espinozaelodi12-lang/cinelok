@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CINELOK</title>
+
+<style>
+body{
+    margin:0;
+    background:#141414;
+    font-family:Arial,Helvetica,sans-serif;
+    color:white;
+}
+
+header{
+    background:black;
+    padding:15px 30px;
+    font-size:30px;
+    font-weight:bold;
+    color:#e50914;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    padding:25px;
+}
+
+.movie{
+    cursor:pointer;
+    transition:transform 0.3s;
+    text-decoration:none;
+    color:white;
+}
+
+.movie:hover{
+    transform:scale(1.1);
+}
+
+.movie img{
+    width:100%;
+    border-radius:8px;
+}
+
+.movie p{
+    text-align:center;
+    margin-top:8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>CINELOK</header>
+
+<div class="grid">
+
+<a href="https://www.youtube.com/watch?v=VIDEO_ID1" target="_blank" class="movie">
+<img src="https://i.imgur.com/4M7IWwP.jpg">
+<p>Película 1</p>
+</a>
+
+<a href="https://www.youtube.com/watch?v=VIDEO_ID2" target="_blank" class="movie">
+<img src="https://i.imgur.com/4M7IWwP.jpg">
+<p>Película 2</p>
+</a>
+
+<a href="https://www.youtube.com/watch?v=VIDEO_ID3" target="_blank" class="movie">
+<img src="https://i.imgur.com/4M7IWwP.jpg">
+<p>Película 3</p>
+</a>
+
+</div>
+
+</body>
+</html>
